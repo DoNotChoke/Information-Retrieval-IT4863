@@ -1,0 +1,6 @@
+elasticsearch
+datasets~=4.2.0
+numpy
+pandas
+huggingface-hub~=0.35.3
+huggingface_hub[hf_xet]
